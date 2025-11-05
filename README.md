@@ -29,22 +29,27 @@ To set up the project, follow these steps:
 ## 📝 References to Code
 This project builds upon several open-source implementations. We gratefully acknowledge the following projects. However, if you identify any references that have been inadvertently omitted or incorrectly attributed, please bring this to our attention by contacting us. We are committed to maintaining proper academic integrity and will promptly address any oversights to ensure complete and accurate attribution of all contributing works.
 
-**Soft Actor-Critic with Extensions​**
-​​Source​​: https://github.com/BY571/Soft-Actor-Critic-and-Extensions
-**Model Predictive Control for CARLA​**
-​​Source​​: https://github.com/Slimercorp/MPC-Carla
-**Separating axis theorem**
-​​Source​​: https://github.com/JuantAldea/Separating-Axis-Theorem
-**Carla Env**
-​​Source​​: https://github.com/balukabalu/carla-pedestrian-avoid/tree/static_pedestrian
-**Network**
-​Source​​: https://blog.csdn.net/m0_47256162/article/details/128595011
-Source: https://blog.csdn.net/java1314777/article/details/134687303
+**Soft Actor-Critic with Extensions​**  
+​Source​​: https://github.com/BY571/Soft-Actor-Critic-and-Extensions 
+
+**Model Predictive Control for CARLA​**  
+​Source​​: https://github.com/Slimercorp/MPC-Carla  
+
+**Separating axis theorem**  
+​​Source​​: https://github.com/JuantAldea/Separating-Axis-Theorem  
+
+**Carla Env**  
+​​Source​​: https://github.com/balukabalu/carla-pedestrian-avoid/tree/static_pedestrian  
+
+**Network**  
+​Source​​: https://blog.csdn.net/m0_47256162/article/details/128595011  
+Source: https://blog.csdn.net/java1314777/article/details/134687303 
 # baseline
-**PPO-Lag**
-​Source​​: https://github.com/akjayant/PPO_Lagrangian_PyTorch
+**PPO-Lag**  
+​Source​​: https://github.com/akjayant/PPO_Lagrangian_PyTorch 
+
 ## Citation 
 
 ## Acknowledge
-wangpeng
+
 
